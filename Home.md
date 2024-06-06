@@ -26,5 +26,4 @@ But the mainframe you want to connect to only exposes its REST API (ZOWE) which 
 
 ## Limitations
 * In the z/OS Unix Files view symlinks are not displayed correctly. I haven't figuered out a way, how to compute a symlinks target with ZOWE.
-* Condition code is not displayed in the jobs view
 
