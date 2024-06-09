@@ -22,8 +22,8 @@ But the mainframe you want to connect to only exposes its REST API (ZOWE) which 
   ![Unbenannt](https://github.com/tgmz/de.tgmz.aqua.connection.zowe/assets/6095745/66ffff11-0d4f-40a1-ab11-46bddadf773d)
 
 * Click "Save and Connect" and type your credentials
-* Done!
+* Datasets-, z/OS Unix Files and Job view get populated
 
 ## Limitations
-* In the z/OS Unix Files view symlinks are not displayed correctly. I haven't figuered out a way, how to compute a symlinks target with ZOWE.
+* In the z/OS Unix Files view symlinks are not displayed correctly. I haven't figuered out a way, how to compute a symlinks target with ZOWE SDK
 
