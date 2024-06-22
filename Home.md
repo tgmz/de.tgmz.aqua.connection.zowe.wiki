@@ -6,10 +6,10 @@ But the mainframe you want to connect to only exposes its REST API (ZOWE) which 
 
 ## Installation instructions
 * Open IBM Explorer Aqua 3.3 and click "Help -> Install new Software ..."
-* In "Work with:" type "https://tgmz.github.io/de.tgmz.aqua.connection.zowe/" and hit _Enter_
+* In "Work with:" type "https://tgmz.github.io/de.tgmz.aqua/" and hit _Enter_
 * Choose "ZOWE Connector for IBM Aqua Feature"
 
-   ![Unbenannt](https://github.com/tgmz/de.tgmz.aqua.connection.zowe/assets/6095745/dc0d27a8-bab4-4f2f-a351-04c785e1c373)
+![image](https://github.com/tgmz/de.tgmz.aqua.connection.zowe/assets/6095745/33fcd2d7-5967-4782-a5ef-9ccadc51de61)
 
 * Accept the license agreements (Eclipse Public License EPL 2.0)
 * The plugin isn't signend (yet) so please choose to trust it.
@@ -25,5 +25,5 @@ But the mainframe you want to connect to only exposes its REST API (ZOWE) which 
 * Datasets-, z/OS Unix Files and Job view get populated
 
 ## Limitations
-* In the z/OS Unix Files view symlinks are not displayed correctly. I haven't figuered out a way, how to compute a symlinks target with ZOWE SDK
+* Not known. Contact me if you miss something.
 
