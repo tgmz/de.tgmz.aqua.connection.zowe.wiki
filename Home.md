@@ -12,7 +12,7 @@ But the mainframe you want to connect to only exposes its REST API (ZOWE) which 
 ![image](https://github.com/tgmz/de.tgmz.aqua.connection.zowe/assets/6095745/33fcd2d7-5967-4782-a5ef-9ccadc51de61)
 
 * Accept the license agreements (Eclipse Public License EPL 2.0)
-* The plugin isn't signend (yet) so please choose to trust it.
+* Accept my self-signed certificate.
 * Restart Aqua and open the "Host connections" view. You will find a new category "ZOWE"
 
   ![Unbenannt](https://github.com/tgmz/de.tgmz.aqua.connection.zowe/assets/6095745/1b8e80f3-ca7d-4d7e-800b-238e3d6b54ba)
@@ -21,7 +21,7 @@ But the mainframe you want to connect to only exposes its REST API (ZOWE) which 
 
   ![Unbenannt](https://github.com/tgmz/de.tgmz.aqua.connection.zowe/assets/6095745/66ffff11-0d4f-40a1-ab11-46bddadf773d)
 
-* Click "Save and Connect" and type your credentials
+* Click "Save and Connect" and enter your credentials
 * Datasets-, z/OS Unix Files and Job view get populated
 
 ## Limitations
