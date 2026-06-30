@@ -7,10 +7,9 @@ But the mainframe you want to connect to only exposes its REST API (ZOWE) which 
 ## Installation instructions
 * Open IBM Explorer Aqua 3.3+ and click "Help -> Install new Software ..."
 * In "Work with:" type "https://tgmz.github.io/de.tgmz.aqua/" and hit _Enter_
-* Choose "ZOWE Connector for IBM Aqua Feature"
+* Choose "ZOWE Connector for IBM Aqua Feature" (Versions may vary)
 
 ![image](https://github.com/tgmz/de.tgmz.aqua.connection.zowe/assets/6095745/33fcd2d7-5967-4782-a5ef-9ccadc51de61)
-(Versions may vary)
 
 * Accept the license agreements (Eclipse Public License EPL 2.0)
 * Accept my self-signed certificate.
